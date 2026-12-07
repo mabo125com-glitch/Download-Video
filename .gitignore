@@ -1,0 +1,9 @@
+.venv/
+__pycache__/
+*.pyc
+*.pyo
+downloads/
+edited_reels/
+.env
+.DS_Store
+Thumbs.db
